@@ -1,5 +1,9 @@
-## Hi, I'm Sebastian Celorio 👋
-**Backend Developer** focused on scalable API architecture, software quality, automated testing, and system observability. I build maintainable backend services following software engineering best practices, with an emphasis on validating performance, ensuring reliability, and monitoring system behavior.
+<div align="center">
+
+# 💫 About Me:
+
+</div>
+Backend Developer focused on scalable API architecture, software quality, automated testing, and system observability. I build maintainable backend services following software engineering best practices, with an emphasis on validating performance, ensuring reliability, and monitoring system behavior.
 
 - 🔭 **Currently developing private repositories**
 
